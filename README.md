@@ -35,44 +35,128 @@
 </table>
 
 ---
+## 🐍 Contribution Activity
 
-### 📂 Featured Repositories
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
+</div>
+
+### 💻 Languages & Tools
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/NoahTan915/fastapi-langgraph-agent-protocol"><b>fastapi-langgraph-agent-protocol</b></a><br/>
-      <sub><code>Python</code> • <code>FastAPI</code> • <code>LangGraph</code></sub><br/><br/>
-      Standardized agent communication protocol over FastAPI for structured, interoperable multi-agent workflows.
+    <td align="center" width="110">
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="48" height="48" alt="TypeScript" />
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/NoahTan915/fullstack-langgraph-office-copilot"><b>fullstack-langgraph-office-copilot</b></a><br/>
-      <sub><code>TypeScript</code> • <code>LangGraph</code> • <code>Full-Stack</code></sub><br/><br/>
-      End-to-end workplace productivity copilot pairing a reactive frontend with stateful LangGraph automation.
+    <td align="center" width="110">
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="48" height="48" alt="Python" />
+    </td>
+    <td align="center" width="110">
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="48" height="48" alt="JavaScript" />
+    </td>
+    <td align="center" width="110">
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="48" height="48" alt="C++" />
+    </td>
+    <td align="center" width="110">
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="48" height="48" alt="Java" />
+    </td>
+        <td align="center" width="110">
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="48" height="48" alt="HTML5" />
+    </td>
+        <td align="center" width="110">
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="48" height="48" alt="Git" />
+    </td>
+        <td align="center" width="110">
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="48" height="48" alt="GitHub" />
+    </td>
+        <td align="center" width="110">
+<img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/jira/default.svg" width="48" height="48" alt="Jira" />
+    </td>
+        <td align="center" width="110">
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="48" height="48" alt="Figma" />
+           </td>
+  </tr>
+</table>
+
+
+### 🤖 AI / ML & Data Science
+
+<table>
+  <tr>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" /><br/>
+      <b>NumPy</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" /><br/>
+      <b>Pandas</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="48" height="48" alt="Scikit-learn" /><br/>
+      <b>Scikit-learn</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="48" height="48" alt="TensorFlow" /><br/>
+      <b>TensorFlow</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="48" height="48" alt="Matplotlib" /><br/>
+      <b>Matplotlib</b>
     </td>
   </tr>
+</table>
+
+### 🧰 Tools & Frameworks
+
+<table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/NoahTan915/multitenant-langgraph-sales-agent"><b>multitenant-langgraph-sales-agent</b></a><br/>
-      <sub><code>Python</code> • <code>LangGraph</code> • <code>Multi-Tenancy</code></sub><br/><br/>
-      Autonomous enterprise sales agent featuring tenant isolation, stateful memory, and lead qualification pipelines.
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" width="48" height="48" alt="Streamlit" /><br/>
+      <b>Streamlit</b>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/NoahTan915/nextjs-rag-source-chat-ui"><b>nextjs-rag-source-chat-ui</b></a><br/>
-      <sub><code>TypeScript</code> • <code>Next.js</code> • <code>RAG UI</code></sub><br/><br/>
-      Streaming conversational interface built with Next.js featuring inline citation tracking and source highlighting.
+    <td align="center" width="110">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="48" height="48" alt="Power BI" /><br/>
+      <b>Power BI</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="48" height="48" alt="Jupyter" /><br/>
+      <b>Jupyter</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code" /><br/>
+      <b>VS Code</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" alt="Git" /><br/>
+      <b>Git</b>
     </td>
   </tr>
+</table>
+
+### 🛠️ Databases & Storage
+
+<table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/NoahTan915/rag-api-server"><b>rag-api-server</b></a><br/>
-      <sub><code>Python</code> • <code>FastAPI</code> • <code>Vector Search</code></sub><br/><br/>
-      Dedicated backend service engineered for efficient document ingestion, embedding generation, and low-latency retrieval.
+    <td align="center" width="110">
+      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="48" height="48" alt="PostgreSQL" />
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/gyres/rag-chatbot"><b>gyres/rag-chatbot</b></a><br/>
-      <sub><code>Python</code> • <code>Docker</code> • <code>LangChain</code> • <code>FAISS</code></sub><br/><br/>
-      Dockerized RAG chatbot answering questions from uploaded PDF/TXT documents using OpenAI embeddings and FAISS.
+    <td align="center" width="110">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="48" height="48" alt="Power BI" /><br/>
+    </td>
+    <td align="center" width="110">
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="48" height="48" alt="MySQL" />
+    </td>
+    <td align="center" width="110">
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="48" height="48" alt="MongoDB" />
+    </td>
+    <td align="center" width="110">
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="48" height="48" alt="Firebase" />
+    </td>
+        <td align="center" width="110">
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" width="48" height="48" alt="Supabase" />
+    </td>
+        <td align="center" width="110">
+<img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/redis/default.svg" width="48" height="48" alt="Redis" />
     </td>
   </tr>
 </table>
